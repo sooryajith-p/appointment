@@ -1,0 +1,26 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-weight: 700;
+    font-size: 34px;
+}
+
+.subtitle {
+    color: #6c757d;
+}
